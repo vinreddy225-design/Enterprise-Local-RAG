@@ -1,0 +1,13 @@
+# .NET Core
+bin/
+obj/
+appsettings.Development.json
+
+# Node.js / React
+node_modules/
+dist/
+.env
+.env.local
+
+# Mac OS
+.DS_Store
